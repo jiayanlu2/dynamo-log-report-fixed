@@ -1,0 +1,87 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+../tests/test_outputs.py FFFF                                            [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_report_is_valid_json_object _______________________
+
+    def test_report_is_valid_json_object():
+        """Verifies instruction.md success criterion 1: create /app/report.json as a valid JSON object."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert REPORT_PATH.exists(), "Criterion 1 failed: /app/report.json does not exist"
+E       AssertionError: Criterion 1 failed: /app/report.json does not exist
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:8: AssertionError
+_____________________________ test_total_requests ______________________________
+
+    def test_total_requests():
+        """Verifies instruction.md success criterion 2: total_requests must equal 6."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert REPORT_PATH.exists(), "Criterion 1 failed: /app/report.json does not exist"
+E       AssertionError: Criterion 1 failed: /app/report.json does not exist
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:8: AssertionError
+_______________________________ test_unique_ips ________________________________
+
+    def test_unique_ips():
+        """Verifies instruction.md success criterion 3: unique_ips must equal 3."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:27: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert REPORT_PATH.exists(), "Criterion 1 failed: /app/report.json does not exist"
+E       AssertionError: Criterion 1 failed: /app/report.json does not exist
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:8: AssertionError
+________________________________ test_top_path _________________________________
+
+    def test_top_path():
+        """Verifies instruction.md success criterion 4: top_path must equal /index.html."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert REPORT_PATH.exists(), "Criterion 1 failed: /app/report.json does not exist"
+E       AssertionError: Criterion 1 failed: /app/report.json does not exist
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:8: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_report_is_valid_json_object - Assertion...
+FAILED ../tests/test_outputs.py::test_total_requests - AssertionError: Criter...
+FAILED ../tests/test_outputs.py::test_unique_ips - AssertionError: Criterion ...
+FAILED ../tests/test_outputs.py::test_top_path - AssertionError: Criterion 1 ...
+============================== 4 failed in 0.02s ===============================

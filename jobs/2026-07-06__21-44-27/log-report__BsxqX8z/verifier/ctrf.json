@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783392272.3054523,
+            "stop": 1783392272.3180742
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_is_valid_json_object",
+                "status": "passed",
+                "duration": 0.000360250000000395,
+                "start": 1783392272.312986,
+                "stop": 1783392272.3134801,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "passed",
+                "duration": 0.00029670900000011713,
+                "start": 1783392272.31357,
+                "stop": 1783392272.3139596,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.0002777919999998879,
+                "start": 1783392272.3140357,
+                "stop": 1783392272.3144102,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0003908749999999017,
+                "start": 1783392272.3144825,
+                "stop": 1783392272.3179672,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_top_path():\n        \"\"\"Verifies instruction.md success criterion 4: top_path must equal /index.html.\"\"\"\n        report = load_report()\n>       assert report.get(\"top_path\") == \"/index.html\"\nE       AssertionError: assert '/wrong.html' == '/index.html'\nE         \nE         - /index.html\nE         + /wrong.html\n\n/tests/test_outputs.py:34: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
